@@ -5453,6 +5453,12 @@
     "reason": "단순 식품용 프리믹스 원료",
     "verdict": "exclude_candidate"
   },
+  "20050614233734": {
+    "company": "씨제이제일제당(주)",
+    "name": "런던 베이글 믹스",
+    "reason": "베이커리 조리용 믹스 원료",
+    "verdict": "exclude_candidate"
+  },
   "20050621003165": {
     "company": "연우제다",
     "name": "소백 한국산 유기농 말차",
@@ -11013,6 +11019,18 @@
     "company": "주식회사 디스다임",
     "name": "프리미엄 요거트 파우더",
     "reason": "음료 제조용 B2B 파우더",
+    "verdict": "exclude_candidate"
+  },
+  "20140344199601": {
+    "company": "주식회사 디스다임",
+    "name": "코코넛 파우더",
+    "reason": "음료 및 제과용 기호성 파우더",
+    "verdict": "exclude_candidate"
+  },
+  "20140344199602": {
+    "company": "주식회사 디스다임",
+    "name": "리얼 바나나 파우더",
+    "reason": "음료 및 제과용 기호성 파우더",
     "verdict": "exclude_candidate"
   },
   "20140344199676": {
@@ -31775,6 +31793,12 @@
     "reason": "제과 및 베이커리용 일반 식자재",
     "verdict": "exclude_candidate"
   },
+  "20230196312102": {
+    "company": "(주)가현식품",
+    "name": "밤슈",
+    "reason": "일반 베이커리 디저트 완제품",
+    "verdict": "exclude_candidate"
+  },
   "2023020700119": {
     "company": "TaneeUs(타니어스)",
     "name": "TA-300",
@@ -35351,6 +35375,30 @@
     "reason": "필수 유지 키워드 비트 포함",
     "verdict": "keep"
   },
+  "2025054834217": {
+    "company": "주식회사 프레니쉬",
+    "name": "바른다짐 단호박",
+    "reason": "단순 농산물 식자재",
+    "verdict": "exclude_candidate"
+  },
+  "202505483427": {
+    "company": "주식회사 프레니쉬",
+    "name": "바른다짐 양파",
+    "reason": "단순 농산물 식자재",
+    "verdict": "exclude_candidate"
+  },
+  "202505483428": {
+    "company": "주식회사 프레니쉬",
+    "name": "바른다짐 파프리카",
+    "reason": "단순 농산물 식자재",
+    "verdict": "exclude_candidate"
+  },
+  "202505483429": {
+    "company": "주식회사 프레니쉬",
+    "name": "바른다짐 무우",
+    "reason": "단순 농산물 식자재",
+    "verdict": "exclude_candidate"
+  },
   "2025054895523": {
     "company": "농업회사법인 주식회사 푸드랩",
     "name": "스위트샐러드믹스",
@@ -35541,6 +35589,18 @@
     "company": "주식회사 신비바이오",
     "name": "IBT-01 복합물",
     "reason": "애매한 원료 복합물로 유지",
+    "verdict": "keep"
+  },
+  "2025057771156": {
+    "company": "주식회사 신비바이오",
+    "name": "BQ-10 복합물",
+    "reason": "프락토올리고당 및 비타민 함유 원료",
+    "verdict": "keep"
+  },
+  "2025057771157": {
+    "company": "주식회사 신비바이오",
+    "name": "키오뉴트림 복합물",
+    "reason": "차전자피, 알로에 등 기능성 성분 함유",
     "verdict": "keep"
   },
   "202505806834": {
@@ -36303,6 +36363,18 @@
     "company": "농업회사법인(주) 콧털삼촌",
     "name": "갈아만든 태추단감",
     "reason": "기능성 브랜딩 없는 단순 과일 가공품",
+    "verdict": "exclude_candidate"
+  },
+  "20250939121411": {
+    "company": "농업회사법인(주) 콧털삼촌",
+    "name": "제주 월동무 조각",
+    "reason": "조리용 단순 썰기 식자재",
+    "verdict": "exclude_candidate"
+  },
+  "20250939121412": {
+    "company": "농업회사법인(주) 콧털삼촌",
+    "name": "제주 월동무 국거리",
+    "reason": "국거리용 단순 식자재",
     "verdict": "exclude_candidate"
   },
   "202509450237": {
