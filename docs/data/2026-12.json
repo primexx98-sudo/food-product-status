@@ -374,11 +374,11 @@
       "판토텐산": -4,
       "비타민A": 1,
       "망간": -1,
-      "비타민K": 2,
+      "비타민K": 3,
       "프로바이오틱스": 7,
       "셀레늄": 4,
       "셀렌": -3,
-      "크롬": -1
+      "크롬": -2
     },
     "ingredient_new": [],
     "ingredient_trending": [
@@ -779,13 +779,13 @@
         "is_new": true
       },
       {
-        "name": "옥수수수염",
+        "name": "미나리",
         "count": 5,
         "count_delta": 5,
         "is_new": true
       },
       {
-        "name": "미나리",
+        "name": "옥수수수염",
         "count": 5,
         "count_delta": 5,
         "is_new": true
